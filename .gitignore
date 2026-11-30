@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[codz]
+*.egg-info/
+.ipynb_checkpoints/
+.mypy_cache/
+.ruff_cache/
+
+# uv / 虚拟环境
+.venv/
+
+# 环境变量与密钥（模板 .env.example 保留）
+.env
+.env.*
+!.env.example
+
+# 数据集与实验产物（脚本运行时下载 / 生成）
+datasets/
+outputs/
+eval-results/
+eval_results/
+train_results/
+analysis_results/
+**/swanlog/
+*.swanlab
+
+# 编辑器与系统
+.idea/
+.vscode/
+.DS_Store
