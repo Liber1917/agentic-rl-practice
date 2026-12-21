@@ -1,0 +1,3 @@
+[submodule "third_party/pytrio-skill"]
+	path = third_party/pytrio-skill
+	url = https://github.com/SwanHubX/pytrio-skill.git
